@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@dabb/shared-types": "workspace:*",
-    "uuid": "^14.0.2"
+    "uuid": "^14.0.3"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^5.0.0",
